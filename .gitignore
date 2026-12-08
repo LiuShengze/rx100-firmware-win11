@@ -1,0 +1,5 @@
+# Downloaded Sony binaries are never committed
+downloads/
+*.exe
+*.dmg
+*.zip
